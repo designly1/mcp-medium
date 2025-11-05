@@ -10,6 +10,10 @@
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that enables AI assistants to publish posts to Medium.
 
+<a href="https://glama.ai/mcp/servers/@designly1/mcp-medium">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@designly1/mcp-medium/badge" alt="Medium Server MCP server" />
+</a>
+
 ## Features
 
 - **Publish Posts**: Create and publish articles to Medium
